@@ -1,0 +1,29 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+.container {
+    position: relative;
+    display: inline-block;
+}
+
+video,
+canvas {
+    width: 640px;
+    height: 580px;
+    border-radius: 10px;
+}
+
+canvas {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+#status {
+    margin-top: 20px;
+    font-size: 24px;
+}

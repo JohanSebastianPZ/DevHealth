@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <title>DevHealth Vision</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <h1>🧍 DevHealth Vision</h1>
+        <p>Pulsa "C" para calibrar postura</p>
+
+        <div class="container">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <div id="status">Estado: OK</div>
+
+        <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
